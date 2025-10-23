@@ -1,0 +1,15 @@
+body {
+    text-align: center;
+    background-color: rgb(31, 136, 57);
+    
+}
+h1,h2,h3,big {
+    background-color: white;
+    color:chocolate;
+}
+header {
+    background-color: white;
+}
+table {
+    background-color: white;
+}
